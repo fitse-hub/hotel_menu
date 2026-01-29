@@ -39,6 +39,42 @@ Ensure these directories are writable:
 - `storage/`
 - `bootstrap/cache/`
 
+## Docker Deployment
+
+### Dockerfile Requirements
+Your Dockerfile now includes all necessary PHP extensions:
+- **GD Extension**: For image processing (intervention/image)
+- **PostgreSQL Extension**: For database connectivity
+- **ZIP Extension**: For Composer operations
+
+### Build and Run
+```bash
+# Build the Docker image
+docker build -t your-app-name .
+
+# Run the container
+docker run -p 8080:8080 your-app-name
+```
+
+### Docker Compose (Optional)
+Create a `docker-compose.yml` for easier management:
+```yaml
+version: '3.8'
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - APP_ENV=production
+      - DB_CONNECTION=pgsql
+      - DB_HOST=aws-1-eu-west-1.pooler.supabase.com
+      - DB_PORT=5432
+      - DB_DATABASE=postgres
+      - DB_USERNAME=postgres.hngmakxwopenklvvzbax
+      - DB_PASSWORD=WKBasGwRsU2hzM9b
+```
+
 ## Deployment Commands
 
 ### For Docker/Container Deployment:
