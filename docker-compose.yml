@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - APP_NAME=Laravel
+      - APP_ENV=production
+      - APP_KEY=base64:AUWgJcWGTPWAzCtQnUxTSOkD6KowShJqYZ/VQpky6kw=
+      - APP_DEBUG=false
+      - APP_URL=http://localhost:8080
+      - DB_CONNECTION=pgsql
+      - DB_HOST=aws-1-eu-west-1.pooler.supabase.com
+      - DB_PORT=5432
+      - DB_DATABASE=postgres
+      - DB_USERNAME=postgres.hngmakxwopenklvvzbax
+      - DB_PASSWORD=WKBasGwRsU2hzM9b
+      - SESSION_DRIVER=database
+      - CACHE_STORE=database
+      - QUEUE_CONNECTION=database
+    volumes:
+      - ./storage:/app/storage
+    restart: unless-stopped
