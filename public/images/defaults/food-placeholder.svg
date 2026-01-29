@@ -1,0 +1,83 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Gradient -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fed7aa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fecaca;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="plate-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="shadow-gradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bg-gradient)"/>
+  
+  <!-- Plate Shadow -->
+  <ellipse cx="200" cy="210" rx="130" ry="85" fill="url(#shadow-gradient)"/>
+  
+  <!-- Plate -->
+  <ellipse cx="200" cy="200" rx="120" ry="80" fill="url(#plate-gradient)" stroke="#e2e8f0" stroke-width="3"/>
+  <ellipse cx="200" cy="195" rx="110" ry="70" fill="none" stroke="#f1f5f9" stroke-width="1"/>
+  
+  <!-- Food Items -->
+  <!-- Main dish (steak/protein) -->
+  <ellipse cx="200" cy="180" rx="55" ry="35" fill="#92400e" opacity="0.8"/>
+  <ellipse cx="200" cy="175" rx="45" ry="25" fill="#b45309" opacity="0.9"/>
+  <ellipse cx="195" cy="170" rx="35" ry="18" fill="#d97706" opacity="0.7"/>
+  
+  <!-- Grill marks -->
+  <rect x="175" y="165" width="50" height="2" fill="#78350f" opacity="0.6"/>
+  <rect x="175" y="175" width="50" height="2" fill="#78350f" opacity="0.6"/>
+  
+  <!-- Side vegetables -->
+  <circle cx="150" cy="200" r="18" fill="#16a34a" opacity="0.8"/>
+  <circle cx="150" cy="200" r="12" fill="#22c55e" opacity="0.9"/>
+  
+  <circle cx="250" cy="200" r="16" fill="#dc2626" opacity="0.8"/>
+  <circle cx="250" cy="200" r="10" fill="#ef4444" opacity="0.9"/>
+  
+  <ellipse cx="180" cy="220" rx="15" ry="10" fill="#eab308" opacity="0.8"/>
+  <ellipse cx="220" cy="220" rx="15" ry="10" fill="#f59e0b" opacity="0.8"/>
+  
+  <!-- Garnish -->
+  <circle cx="210" cy="160" r="3" fill="#22c55e" opacity="0.7"/>
+  <circle cx="190" cy="160" r="3" fill="#22c55e" opacity="0.7"/>
+  <circle cx="200" cy="155" r="2" fill="#ef4444" opacity="0.8"/>
+  
+  <!-- Utensils -->
+  <!-- Fork -->
+  <g transform="translate(80, 100)">
+    <rect x="0" y="0" width="4" height="80" fill="#64748b" rx="2"/>
+    <rect x="-3" y="0" width="3" height="12" fill="#64748b" rx="1"/>
+    <rect x="4" y="0" width="3" height="12" fill="#64748b" rx="1"/>
+    <rect x="-1" y="0" width="3" height="16" fill="#64748b" rx="1"/>
+    <rect x="2" y="0" width="3" height="16" fill="#64748b" rx="1"/>
+  </g>
+  
+  <!-- Knife -->
+  <g transform="translate(320, 100)">
+    <rect x="0" y="0" width="4" height="80" fill="#64748b" rx="2"/>
+    <path d="M-2 0 L8 0 L6 20 L0 20 Z" fill="#94a3b8"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="100" cy="80" r="3" fill="#fbbf24" opacity="0.3"/>
+  <circle cx="300" cy="80" r="4" fill="#f97316" opacity="0.3"/>
+  <circle cx="120" cy="250" r="2" fill="#10b981" opacity="0.4"/>
+  <circle cx="280" cy="250" r="3" fill="#8b5cf6" opacity="0.4"/>
+  
+  <!-- Text -->
+  <text x="200" y="50" text-anchor="middle" fill="#374151" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">
+    Delicious Restaurant
+  </text>
+  <text x="200" y="280" text-anchor="middle" fill="#6b7280" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">
+    Photo coming soon
+  </text>
+</svg>
